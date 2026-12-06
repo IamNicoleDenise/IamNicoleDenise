@@ -43,9 +43,10 @@ Every build keeps a human in the loop: AI drafts, scores, and suggests; people d
 
 I document builds on YouTube so you can see how the systems come together.
 
+<a href="https://youtu.be/NrxpVzUayZ0"><img src="https://img.youtube.com/vi/NrxpVzUayZ0/mqdefault.jpg" width="360" alt="My 2026 Year in Review: Building AI, Cloud & Automation Systems | Builder Wrapped"/></a>
 <a href="https://youtu.be/Nboa2k5Axew"><img src="https://img.youtube.com/vi/Nboa2k5Axew/mqdefault.jpg" width="360" alt="I Built an AI Stylist with ChatGPT — Try It Yourself!"/></a>
 
-**Latest:** [I Built an AI Stylist with ChatGPT — Try It Yourself!](https://youtu.be/Nboa2k5Axew)
+**Latest:** [My 2026 Builder Wrapped: A Year in Review](https://youtu.be/NrxpVzUayZ0) · **Before that:** [I Built an AI Stylist with ChatGPT — Try It Yourself!](https://youtu.be/Nboa2k5Axew)
 
 ### 🎯 Where I'm headed
 
